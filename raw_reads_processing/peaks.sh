@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# bash reads/peaks.sh ASSAY mapped.bam FRAGMENT_LENGTH NEW_DIR [input.bam]
+# bash raw_reads_processing/peaks.sh ASSAY mapped.bam FRAGMENT_LENGTH NEW_DIR [input.bam]
 set -euo pipefail
 mark=$1 bam=$2 len=$3 out=$4
 [[ $len == NA || $len == 0 ]] && len=100
