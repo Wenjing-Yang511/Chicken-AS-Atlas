@@ -1,6 +1,5 @@
 #!/usr/bin/env bash
 # bash variants/mendelian.sh pass.vcf.gz LINE6_ID LINE7_ID NEW_DIR F1_ID [F1_ID ...]
-# Autosomal diploid inheritance. Parent order defines the count orientation.
 set -euo pipefail
 [[ $# -ge 5 ]] || exit 2
 vcf=$1 l6=$2 l7=$3 out=$4
@@ -19,7 +18,6 @@ for child in "$@"; do
     bcftools view -s "$child,$l6,$l7" -Ou "$out/autosomes.vcf.gz" |
         bcftools view -i 'GT[0]="het"' -Oz -o "$prefix.het.vcf.gz"
     bcftools +mendelian2 "$prefix.het.vcf.gz" -p "$child,$l6,$l7" -m gEMS -Oz -o "$prefix.consistent.vcf.gz"
-    # Sample order is child, Line 6, Line 7. Require opposite homozygotes for orientation.
     bcftools view -i '(GT[1]="RR" && GT[2]="AA") || (GT[1]="AA" && GT[2]="RR")' \
         "$prefix.consistent.vcf.gz" -Oz -o "$prefix.oriented.vcf.gz"
     bcftools view -s "$child" -Oz -o "$prefix.count.vcf.gz" "$prefix.oriented.vcf.gz"

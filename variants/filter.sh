@@ -3,8 +3,6 @@
 set -euo pipefail
 ref=$1 vcf=$2 out=$3
 mkdir "$out"
-# Reject an already flagged source. Applying new thresholds on top of old
-# MQ40 flags would silently retain the old exclusions.
 bcftools query -f '%FILTER\n' "$vcf" | awk '$1!="PASS" && $1!="." {bad=1}
     END {if(bad){print "Use original unfiltered calls, not a flagged VCF" > "/dev/stderr";exit 1}}'
 gatk SelectVariants -R "$ref" -V "$vcf" --select-type-to-include SNP -O "$out/snps.vcf.gz"
