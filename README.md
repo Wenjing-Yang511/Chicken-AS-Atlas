@@ -1,4 +1,4 @@
-This repository contains analysis code for the paper *Tissue context shapes allele-specific chromatin and transcriptional regulation in the chicken genome* by Yang et al.
+This repository contains analysis code for the paper *Tissue context shapes allele-specific chromatin and transcriptional regulation in the chicken genome*.
 
 ## Contents
 
@@ -9,3 +9,4 @@ This repository contains analysis code for the paper *Tissue context shapes alle
 - `sequence/` — Sequence modeling with LS-GKM and prediction of allelic effects with deltaSVM
 - `gwas/` — GWAS of Marek’s disease mortality, variance estimation and conditional analysis
 - `analysis/` — Cross-tissue heterogeneity, matched downsampling, expression-matched enrichment, TWAS and differential expression with DESeq2
+
