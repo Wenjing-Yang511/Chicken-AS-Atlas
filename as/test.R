@@ -16,7 +16,6 @@ set.seed(123)
 cutoffs <- replicate(1000, {
     x <- rbinom(nrow(d), d$totalCount, 0.5)
     null <- exact(x,d$totalCount)
-    # Stop before the first grid point exceeding the target.
     fdr <- findInterval(grid[keep],sort(null))/observed[keep]
     valid <- which(cumsum(fdr > target)==0)
     if (length(valid)) grid[keep][max(valid)] else NA_real_
