@@ -1,7 +1,7 @@
 | Script | Analysis |
 | --- | --- |
-| `reads/map.sh` | Read trimming, alignment and filtering |
-| `reads/peaks.sh` | Peak calling |
+| `raw_reads_processing/map.sh` | Read trimming, alignment and filtering |
+| `raw_reads_processing/peaks.sh` | Peak calling |
 | `variants/gatk.sh`, `variants/filter.sh` | BAM preprocessing, variant calling, joint genotyping and SNP filtering |
 | `variants/mendelian.sh` | Mendelian consistency and parental allele assignment |
 | `variants/beagle.sh` | Genotype phasing with Beagle |
