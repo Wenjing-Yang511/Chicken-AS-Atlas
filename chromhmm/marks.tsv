@@ -1,0 +1,219 @@
+BMarrow_CA	ATAC	ATAC_BMarrow_CA.bam	
+BMarrow_CB	ATAC	ATAC_BMarrow_CB.bam	
+Cecum_CA	ATAC	ATAC_Cecum_CA.bam	
+Cecum_CB	ATAC	ATAC_Cecum_CB.bam	
+Colon_CA	ATAC	ATAC_Colon_CA.bam	
+Colon_CB	ATAC	ATAC_Colon_CB.bam	
+Duodenum_CA	ATAC	ATAC_Duodenum_CA.bam	
+Duodenum_CB	ATAC	ATAC_Duodenum_CB.bam	
+Gizzard_CA	ATAC	ATAC_Gizzard_CA.bam	
+Gizzard_CB	ATAC	ATAC_Gizzard_CB.bam	
+Heart_CA	ATAC	ATAC_Heart_CA.bam	
+Heart_CB	ATAC	ATAC_Heart_CB.bam	
+Ileum_CA	ATAC	ATAC_Ileum_CA.bam	
+Ileum_CB	ATAC	ATAC_Ileum_CB.bam	
+Jejunum_CA	ATAC	ATAC_Jejunum_CA.bam	
+Jejunum_CB	ATAC	ATAC_Jejunum_CB.bam	
+Kidney_CA	ATAC	ATAC_Kidney_CA.bam	
+Kidney_CB	ATAC	ATAC_Kidney_CB.bam	
+Lung_CA	ATAC	ATAC_Lung_CA.bam	
+Lung_CB	ATAC	ATAC_Lung_CB.bam	
+Provent_CA	ATAC	ATAC_Provent_CA.bam	
+Provent_CB	ATAC	ATAC_Provent_CB.bam	
+ShellGland_CA	ATAC	ATAC_ShellGland_CA.bam	
+ShellGland_CB	ATAC	ATAC_ShellGland_CB.bam	
+Testis_CA	ATAC	ATAC_Testis_CA.bam	
+Testis_CB	ATAC	ATAC_Testis_CB.bam	
+Thymus_CA	ATAC	ATAC_Thymus_CA.bam	
+Thymus_CB	ATAC	ATAC_Thymus_CB.bam	
+Trachea_CA	ATAC	ATAC_Trachea_CA.bam	
+Trachea_CB	ATAC	ATAC_Trachea_CB.bam	
+Adipose_CA	ATAC	DNaseSeq_Adipose_CA.bam	
+Adipose_CB	ATAC	DNaseSeq_Adipose_CB.bam	
+Cerebellum_CA	ATAC	DNaseSeq_Cerebellum_CA.bam	
+Cerebellum_CB	ATAC	DNaseSeq_Cerebellum_CB.bam	
+Cortex_CA	ATAC	DNaseSeq_Cortex_CA.bam	
+Cortex_CB	ATAC	DNaseSeq_Cortex_CB.bam	
+Hypothalamus_CB	ATAC	DNaseSeq_Hypothalamus_CB.bam	
+Liver_CA	ATAC	DNaseSeq_Liver_CA.bam	
+Liver_CB	ATAC	DNaseSeq_Liver_CB.bam	
+Muscle_CA	ATAC	DNaseSeq_Muscle_CA.bam	
+Muscle_CB	ATAC	DNaseSeq_Muscle_CB.bam	
+Spleen_CA	ATAC	DNaseSeq_Spleen_CA.bam	
+Spleen_CB	ATAC	DNaseSeq_Spleen_CB.bam	
+Adipose_CA	H3K27ac	H3K27ac_Adipose_CA.bam	Input_Adipose_CA.bam
+Adipose_CB	H3K27ac	H3K27ac_Adipose_CB.bam	Input_Adipose_CB.bam
+BMarrow_CA	H3K27ac	H3K27ac_BMarrow_CA.bam	Input_BMarrow_CA.bam
+BMarrow_CB	H3K27ac	H3K27ac_BMarrow_CB.bam	Input_BMarrow_CB.bam
+Cecum_CA	H3K27ac	H3K27ac_Cecum_CA.bam	Input_Cecum_CA.bam
+Cecum_CB	H3K27ac	H3K27ac_Cecum_CB.bam	Input_Cecum_CB.bam
+Cerebellum_CA	H3K27ac	H3K27ac_Cerebellum_CA.bam	Input_Cerebellum_CA.bam
+Cerebellum_CB	H3K27ac	H3K27ac_Cerebellum_CB.bam	Input_Cerebellum_CB.bam
+Colon_CA	H3K27ac	H3K27ac_Colon_CA.bam	Input_Colon_CA.bam
+Colon_CB	H3K27ac	H3K27ac_Colon_CB.bam	Input_Colon_CB.bam
+Cortex_CA	H3K27ac	H3K27ac_Cortex_CA.bam	Input_Cortex_CA.bam
+Cortex_CB	H3K27ac	H3K27ac_Cortex_CB.bam	Input_Cortex_CB.bam
+Duodenum_CA	H3K27ac	H3K27ac_Duodenum_CA.bam	Input_Duodenum_CA.bam
+Duodenum_CB	H3K27ac	H3K27ac_Duodenum_CB.bam	Input_Duodenum_CB.bam
+Gizzard_CA	H3K27ac	H3K27ac_Gizzard_CA.bam	Input_Gizzard_CA.bam
+Gizzard_CB	H3K27ac	H3K27ac_Gizzard_CB.bam	Input_Gizzard_CB.bam
+Heart_CA	H3K27ac	H3K27ac_Heart_CA.bam	Input_Heart_CA.bam
+Heart_CB	H3K27ac	H3K27ac_Heart_CB.bam	Input_Heart_CB.bam
+Hypothalamus_CA	H3K27ac	H3K27ac_Hypothalamus_CA.bam	Input_Hypothalamus_CA.bam
+Hypothalamus_CB	H3K27ac	H3K27ac_Hypothalamus_CB.bam	Input_Hypothalamus_CB.bam
+Ileum_CA	H3K27ac	H3K27ac_Ileum_CA.bam	Input_Ileum_CA.bam
+Ileum_CB	H3K27ac	H3K27ac_Ileum_CB.bam	Input_Ileum_CB.bam
+Jejunum_CA	H3K27ac	H3K27ac_Jejunum_CA.bam	Input_Jejunum_CA.bam
+Jejunum_CB	H3K27ac	H3K27ac_Jejunum_CB.bam	Input_Jejunum_CB.bam
+Kidney_CA	H3K27ac	H3K27ac_Kidney_CA.bam	Input_Kidney_CA.bam
+Kidney_CB	H3K27ac	H3K27ac_Kidney_CB.bam	Input_Kidney_CB.bam
+Liver_CA	H3K27ac	H3K27ac_Liver_CA.bam	Input_Liver_CA.bam
+Liver_CB	H3K27ac	H3K27ac_Liver_CB.bam	Input_Liver_CB.bam
+Lung_CA	H3K27ac	H3K27ac_Lung_CA.bam	Input_Lung_CA.bam
+Lung_CB	H3K27ac	H3K27ac_Lung_CB.bam	Input_Lung_CB.bam
+Muscle_CA	H3K27ac	H3K27ac_Muscle_CA.bam	Input_Muscle_CA.bam
+Muscle_CB	H3K27ac	H3K27ac_Muscle_CB.bam	Input_Muscle_CB.bam
+Provent_CA	H3K27ac	H3K27ac_Provent_CA.bam	Input_Provent_CA.bam
+Provent_CB	H3K27ac	H3K27ac_Provent_CB.bam	Input_Provent_CB.bam
+ShellGland_CA	H3K27ac	H3K27ac_ShellGland_CA.bam	Input_ShellGland_CA.bam
+ShellGland_CB	H3K27ac	H3K27ac_ShellGland_CB.bam	Input_ShellGland_CB.bam
+Spleen_CA	H3K27ac	H3K27ac_Spleen_CA.bam	Input_Spleen_CA.bam
+Spleen_CB	H3K27ac	H3K27ac_Spleen_CB.bam	Input_Spleen_CB.bam
+Testis_CA	H3K27ac	H3K27ac_Testis_CA.bam	Input_Testis_CA.bam
+Testis_CB	H3K27ac	H3K27ac_Testis_CB.bam	Input_Testis_CB.bam
+Thymus_CA	H3K27ac	H3K27ac_Thymus_CA.bam	Input_Thymus_CA.bam
+Thymus_CB	H3K27ac	H3K27ac_Thymus_CB.bam	Input_Thymus_CB.bam
+Trachea_CA	H3K27ac	H3K27ac_Trachea_CA.bam	Input_Trachea_CA.bam
+Trachea_CB	H3K27ac	H3K27ac_Trachea_CB.bam	Input_Trachea_CB.bam
+Adipose_CA	H3K27me3	H3K27me3_Adipose_CA.bam	Input_Adipose_CA.bam
+Adipose_CB	H3K27me3	H3K27me3_Adipose_CB.bam	Input_Adipose_CB.bam
+BMarrow_CA	H3K27me3	H3K27me3_BMarrow_CA.bam	Input_BMarrow_CA.bam
+BMarrow_CB	H3K27me3	H3K27me3_BMarrow_CB.bam	Input_BMarrow_CB.bam
+Cecum_CA	H3K27me3	H3K27me3_Cecum_CA.bam	Input_Cecum_CA.bam
+Cecum_CB	H3K27me3	H3K27me3_Cecum_CB.bam	Input_Cecum_CB.bam
+Cerebellum_CA	H3K27me3	H3K27me3_Cerebellum_CA.bam	Input_Cerebellum_CA.bam
+Cerebellum_CB	H3K27me3	H3K27me3_Cerebellum_CB.bam	Input_Cerebellum_CB.bam
+Colon_CA	H3K27me3	H3K27me3_Colon_CA.bam	Input_Colon_CA.bam
+Colon_CB	H3K27me3	H3K27me3_Colon_CB.bam	Input_Colon_CB.bam
+Cortex_CA	H3K27me3	H3K27me3_Cortex_CA.bam	Input_Cortex_CA.bam
+Cortex_CB	H3K27me3	H3K27me3_Cortex_CB.bam	Input_Cortex_CB.bam
+Duodenum_CA	H3K27me3	H3K27me3_Duodenum_CA.bam	Input_Duodenum_CA.bam
+Duodenum_CB	H3K27me3	H3K27me3_Duodenum_CB.bam	Input_Duodenum_CB.bam
+Gizzard_CA	H3K27me3	H3K27me3_Gizzard_CA.bam	Input_Gizzard_CA.bam
+Gizzard_CB	H3K27me3	H3K27me3_Gizzard_CB.bam	Input_Gizzard_CB.bam
+Heart_CA	H3K27me3	H3K27me3_Heart_CA.bam	Input_Heart_CA.bam
+Heart_CB	H3K27me3	H3K27me3_Heart_CB.bam	Input_Heart_CB.bam
+Hypothalamus_CA	H3K27me3	H3K27me3_Hypothalamus_CA.bam	Input_Hypothalamus_CA.bam
+Hypothalamus_CB	H3K27me3	H3K27me3_Hypothalamus_CB.bam	Input_Hypothalamus_CB.bam
+Ileum_CA	H3K27me3	H3K27me3_Ileum_CA.bam	Input_Ileum_CA.bam
+Ileum_CB	H3K27me3	H3K27me3_Ileum_CB.bam	Input_Ileum_CB.bam
+Jejunum_CA	H3K27me3	H3K27me3_Jejunum_CA.bam	Input_Jejunum_CA.bam
+Jejunum_CB	H3K27me3	H3K27me3_Jejunum_CB.bam	Input_Jejunum_CB.bam
+Kidney_CA	H3K27me3	H3K27me3_Kidney_CA.bam	Input_Kidney_CA.bam
+Kidney_CB	H3K27me3	H3K27me3_Kidney_CB.bam	Input_Kidney_CB.bam
+Liver_CA	H3K27me3	H3K27me3_Liver_CA.bam	Input_Liver_CA.bam
+Liver_CB	H3K27me3	H3K27me3_Liver_CB.bam	Input_Liver_CB.bam
+Lung_CA	H3K27me3	H3K27me3_Lung_CA.bam	Input_Lung_CA.bam
+Lung_CB	H3K27me3	H3K27me3_Lung_CB.bam	Input_Lung_CB.bam
+Muscle_CA	H3K27me3	H3K27me3_Muscle_CA.bam	Input_Muscle_CA.bam
+Muscle_CB	H3K27me3	H3K27me3_Muscle_CB.bam	Input_Muscle_CB.bam
+Provent_CA	H3K27me3	H3K27me3_Provent_CA.bam	Input_Provent_CA.bam
+Provent_CB	H3K27me3	H3K27me3_Provent_CB.bam	Input_Provent_CB.bam
+ShellGland_CA	H3K27me3	H3K27me3_ShellGland_CA.bam	Input_ShellGland_CA.bam
+ShellGland_CB	H3K27me3	H3K27me3_ShellGland_CB.bam	Input_ShellGland_CB.bam
+Spleen_CA	H3K27me3	H3K27me3_Spleen_CA.bam	Input_Spleen_CA.bam
+Spleen_CB	H3K27me3	H3K27me3_Spleen_CB.bam	Input_Spleen_CB.bam
+Testis_CA	H3K27me3	H3K27me3_Testis_CA.bam	Input_Testis_CA.bam
+Testis_CB	H3K27me3	H3K27me3_Testis_CB.bam	Input_Testis_CB.bam
+Thymus_CA	H3K27me3	H3K27me3_Thymus_CA.bam	Input_Thymus_CA.bam
+Thymus_CB	H3K27me3	H3K27me3_Thymus_CB.bam	Input_Thymus_CB.bam
+Trachea_CA	H3K27me3	H3K27me3_Trachea_CA.bam	Input_Trachea_CA.bam
+Trachea_CB	H3K27me3	H3K27me3_Trachea_CB.bam	Input_Trachea_CB.bam
+Adipose_CA	H3K4me1	H3K4me1_Adipose_CA.bam	Input_Adipose_CA.bam
+Adipose_CB	H3K4me1	H3K4me1_Adipose_CB.bam	Input_Adipose_CB.bam
+BMarrow_CA	H3K4me1	H3K4me1_BMarrow_CA.bam	Input_BMarrow_CA.bam
+BMarrow_CB	H3K4me1	H3K4me1_BMarrow_CB.bam	Input_BMarrow_CB.bam
+Cecum_CA	H3K4me1	H3K4me1_Cecum_CA.bam	Input_Cecum_CA.bam
+Cecum_CB	H3K4me1	H3K4me1_Cecum_CB.bam	Input_Cecum_CB.bam
+Cerebellum_CA	H3K4me1	H3K4me1_Cerebellum_CA.bam	Input_Cerebellum_CA.bam
+Cerebellum_CB	H3K4me1	H3K4me1_Cerebellum_CB.bam	Input_Cerebellum_CB.bam
+Colon_CA	H3K4me1	H3K4me1_Colon_CA.bam	Input_Colon_CA.bam
+Colon_CB	H3K4me1	H3K4me1_Colon_CB.bam	Input_Colon_CB.bam
+Cortex_CA	H3K4me1	H3K4me1_Cortex_CA.bam	Input_Cortex_CA.bam
+Cortex_CB	H3K4me1	H3K4me1_Cortex_CB.bam	Input_Cortex_CB.bam
+Duodenum_CA	H3K4me1	H3K4me1_Duodenum_CA.bam	Input_Duodenum_CA.bam
+Duodenum_CB	H3K4me1	H3K4me1_Duodenum_CB.bam	Input_Duodenum_CB.bam
+Gizzard_CA	H3K4me1	H3K4me1_Gizzard_CA.bam	Input_Gizzard_CA.bam
+Gizzard_CB	H3K4me1	H3K4me1_Gizzard_CB.bam	Input_Gizzard_CB.bam
+Heart_CA	H3K4me1	H3K4me1_Heart_CA.bam	Input_Heart_CA.bam
+Heart_CB	H3K4me1	H3K4me1_Heart_CB.bam	Input_Heart_CB.bam
+Hypothalamus_CA	H3K4me1	H3K4me1_Hypothalamus_CA.bam	Input_Hypothalamus_CA.bam
+Hypothalamus_CB	H3K4me1	H3K4me1_Hypothalamus_CB.bam	Input_Hypothalamus_CB.bam
+Ileum_CA	H3K4me1	H3K4me1_Ileum_CA.bam	Input_Ileum_CA.bam
+Ileum_CB	H3K4me1	H3K4me1_Ileum_CB.bam	Input_Ileum_CB.bam
+Jejunum_CA	H3K4me1	H3K4me1_Jejunum_CA.bam	Input_Jejunum_CA.bam
+Jejunum_CB	H3K4me1	H3K4me1_Jejunum_CB.bam	Input_Jejunum_CB.bam
+Kidney_CA	H3K4me1	H3K4me1_Kidney_CA.bam	Input_Kidney_CA.bam
+Kidney_CB	H3K4me1	H3K4me1_Kidney_CB.bam	Input_Kidney_CB.bam
+Liver_CA	H3K4me1	H3K4me1_Liver_CA.bam	Input_Liver_CA.bam
+Liver_CB	H3K4me1	H3K4me1_Liver_CB.bam	Input_Liver_CB.bam
+Lung_CA	H3K4me1	H3K4me1_Lung_CA.bam	Input_Lung_CA.bam
+Lung_CB	H3K4me1	H3K4me1_Lung_CB.bam	Input_Lung_CB.bam
+Muscle_CA	H3K4me1	H3K4me1_Muscle_CA.bam	Input_Muscle_CA.bam
+Muscle_CB	H3K4me1	H3K4me1_Muscle_CB.bam	Input_Muscle_CB.bam
+Provent_CA	H3K4me1	H3K4me1_Provent_CA.bam	Input_Provent_CA.bam
+Provent_CB	H3K4me1	H3K4me1_Provent_CB.bam	Input_Provent_CB.bam
+ShellGland_CA	H3K4me1	H3K4me1_ShellGland_CA.bam	Input_ShellGland_CA.bam
+ShellGland_CB	H3K4me1	H3K4me1_ShellGland_CB.bam	Input_ShellGland_CB.bam
+Spleen_CA	H3K4me1	H3K4me1_Spleen_CA.bam	Input_Spleen_CA.bam
+Spleen_CB	H3K4me1	H3K4me1_Spleen_CB.bam	Input_Spleen_CB.bam
+Testis_CA	H3K4me1	H3K4me1_Testis_CA.bam	Input_Testis_CA.bam
+Testis_CB	H3K4me1	H3K4me1_Testis_CB.bam	Input_Testis_CB.bam
+Thymus_CA	H3K4me1	H3K4me1_Thymus_CA.bam	Input_Thymus_CA.bam
+Thymus_CB	H3K4me1	H3K4me1_Thymus_CB.bam	Input_Thymus_CB.bam
+Trachea_CA	H3K4me1	H3K4me1_Trachea_CA.bam	Input_Trachea_CA.bam
+Trachea_CB	H3K4me1	H3K4me1_Trachea_CB.bam	Input_Trachea_CB.bam
+Adipose_CA	H3K4me3	H3K4me3_Adipose_CA.bam	Input_Adipose_CA.bam
+Adipose_CB	H3K4me3	H3K4me3_Adipose_CB.bam	Input_Adipose_CB.bam
+BMarrow_CA	H3K4me3	H3K4me3_BMarrow_CA.bam	Input_BMarrow_CA.bam
+BMarrow_CB	H3K4me3	H3K4me3_BMarrow_CB.bam	Input_BMarrow_CB.bam
+Cecum_CA	H3K4me3	H3K4me3_Cecum_CA.bam	Input_Cecum_CA.bam
+Cecum_CB	H3K4me3	H3K4me3_Cecum_CB.bam	Input_Cecum_CB.bam
+Cerebellum_CA	H3K4me3	H3K4me3_Cerebellum_CA.bam	Input_Cerebellum_CA.bam
+Cerebellum_CB	H3K4me3	H3K4me3_Cerebellum_CB.bam	Input_Cerebellum_CB.bam
+Colon_CA	H3K4me3	H3K4me3_Colon_CA.bam	Input_Colon_CA.bam
+Colon_CB	H3K4me3	H3K4me3_Colon_CB.bam	Input_Colon_CB.bam
+Cortex_CA	H3K4me3	H3K4me3_Cortex_CA.bam	Input_Cortex_CA.bam
+Cortex_CB	H3K4me3	H3K4me3_Cortex_CB.bam	Input_Cortex_CB.bam
+Duodenum_CA	H3K4me3	H3K4me3_Duodenum_CA.bam	Input_Duodenum_CA.bam
+Duodenum_CB	H3K4me3	H3K4me3_Duodenum_CB.bam	Input_Duodenum_CB.bam
+Gizzard_CA	H3K4me3	H3K4me3_Gizzard_CA.bam	Input_Gizzard_CA.bam
+Gizzard_CB	H3K4me3	H3K4me3_Gizzard_CB.bam	Input_Gizzard_CB.bam
+Heart_CA	H3K4me3	H3K4me3_Heart_CA.bam	Input_Heart_CA.bam
+Heart_CB	H3K4me3	H3K4me3_Heart_CB.bam	Input_Heart_CB.bam
+Hypothalamus_CA	H3K4me3	H3K4me3_Hypothalamus_CA.bam	Input_Hypothalamus_CA.bam
+Hypothalamus_CB	H3K4me3	H3K4me3_Hypothalamus_CB.bam	Input_Hypothalamus_CB.bam
+Ileum_CA	H3K4me3	H3K4me3_Ileum_CA.bam	Input_Ileum_CA.bam
+Ileum_CB	H3K4me3	H3K4me3_Ileum_CB.bam	Input_Ileum_CB.bam
+Jejunum_CA	H3K4me3	H3K4me3_Jejunum_CA.bam	Input_Jejunum_CA.bam
+Jejunum_CB	H3K4me3	H3K4me3_Jejunum_CB.bam	Input_Jejunum_CB.bam
+Kidney_CA	H3K4me3	H3K4me3_Kidney_CA.bam	Input_Kidney_CA.bam
+Kidney_CB	H3K4me3	H3K4me3_Kidney_CB.bam	Input_Kidney_CB.bam
+Liver_CA	H3K4me3	H3K4me3_Liver_CA.bam	Input_Liver_CA.bam
+Liver_CB	H3K4me3	H3K4me3_Liver_CB.bam	Input_Liver_CB.bam
+Lung_CA	H3K4me3	H3K4me3_Lung_CA.bam	Input_Lung_CA.bam
+Lung_CB	H3K4me3	H3K4me3_Lung_CB.bam	Input_Lung_CB.bam
+Muscle_CA	H3K4me3	H3K4me3_Muscle_CA.bam	Input_Muscle_CA.bam
+Muscle_CB	H3K4me3	H3K4me3_Muscle_CB.bam	Input_Muscle_CB.bam
+Provent_CA	H3K4me3	H3K4me3_Provent_CA.bam	Input_Provent_CA.bam
+Provent_CB	H3K4me3	H3K4me3_Provent_CB.bam	Input_Provent_CB.bam
+ShellGland_CA	H3K4me3	H3K4me3_ShellGland_CA.bam	Input_ShellGland_CA.bam
+ShellGland_CB	H3K4me3	H3K4me3_ShellGland_CB.bam	Input_ShellGland_CB.bam
+Spleen_CA	H3K4me3	H3K4me3_Spleen_CA.bam	Input_Spleen_CA.bam
+Spleen_CB	H3K4me3	H3K4me3_Spleen_CB.bam	Input_Spleen_CB.bam
+Testis_CA	H3K4me3	H3K4me3_Testis_CA.bam	Input_Testis_CA.bam
+Testis_CB	H3K4me3	H3K4me3_Testis_CB.bam	Input_Testis_CB.bam
+Thymus_CA	H3K4me3	H3K4me3_Thymus_CA.bam	Input_Thymus_CA.bam
+Thymus_CB	H3K4me3	H3K4me3_Thymus_CB.bam	Input_Thymus_CB.bam
+Trachea_CA	H3K4me3	H3K4me3_Trachea_CA.bam	Input_Trachea_CA.bam
+Trachea_CB	H3K4me3	H3K4me3_Trachea_CB.bam	Input_Trachea_CB.bam
