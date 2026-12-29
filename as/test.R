@@ -21,5 +21,6 @@ cutoffs <- replicate(1000, {
     if (length(valid)) grid[keep][max(valid)] else NA_real_
 })
 d$threshold <- if (all(is.na(cutoffs))) NA_real_ else mean(cutoffs,na.rm=TRUE)
-d$significant <- d$p_value <= d$threshold
+d$significant <- !is.na(d$threshold) & d$p_value <= d$threshold
 write.table(d,args[3],sep="\t",quote=FALSE,row.names=FALSE)
+
