@@ -2,8 +2,7 @@
 | --- | --- |
 | `reads/map.sh` | Read trimming, alignment and filtering |
 | `reads/peaks.sh` | Peak calling |
-| `variants/gatk.sh` | BAM preprocessing, variant calling and joint genotyping |
-| `variants/filter.sh` | SNP filtering (MQ ≥ 30) |
+| `variants/gatk.sh`, `variants/filter.sh` | BAM preprocessing, variant calling, joint genotyping and SNP filtering |
 | `variants/mendelian.sh` | Mendelian consistency and parental allele assignment |
 | `variants/beagle.sh` | Genotype phasing with Beagle |
 | `variants/phase.sh` | Preparation of phased genotypes for WASP |
