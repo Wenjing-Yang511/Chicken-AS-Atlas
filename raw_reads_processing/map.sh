@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# bash reads/map.sh RNA|PE|SE reference.fa_OR_STAR_index k60.bed NEW_DIR R1.fq.gz [R2.fq.gz]
+# bash raw_reads_processing/map.sh RNA|PE|SE reference.fa_OR_STAR_index k60.bed NEW_DIR R1.fq.gz [R2.fq.gz]
 set -euo pipefail
 mode=$1 ref=$2 mask=$3 out=$4
 shift 4
