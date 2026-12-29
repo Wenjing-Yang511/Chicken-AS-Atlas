@@ -5,7 +5,7 @@ mark=$1 bam=$2 len=$3 out=$4
 [[ $len == NA || $len == 0 ]] && len=100
 args=(-f BAM -q 0.01)
 case "$mark" in
-    ATAC|DNaseSeq) args=(-f BAMPE -q 0.05 --shift -100 --broad) ;;
+    ATAC|DNaseSeq) args=(-f BAMPE -q 0.05 --broad) ;;
     H3K27me3) args=(-f BAM -q 0.05 --broad -c "$5") ;;
     H3K4me1|H3K4me3|H3K27ac|CTCF) args+=(-c "$5") ;;
     *) exit 2 ;;
@@ -18,3 +18,4 @@ fi
 mkdir "$out"
 macs2 callpeak -t "$bam" -n "$mark" --outdir "$out" -g 1041122857 \
     --nomodel --extsize "$len" --keep-dup all "${args[@]}"
+
